@@ -10,6 +10,7 @@ TG_TOKEN = os.getenv("BOT_TOKEN")
 CHAT_ID = os.getenv("CHAT")
 TWITCH_CHANNEL = os.getenv("CHANNEL")  # Имя каналы на Twitch
 CHECK_INTERVAL = 60  # Интервал проверки в секундах
+print(TWITCH_CHANNEL)
 
 bot = Bot(token=TG_TOKEN)
 session = Streamlink()
